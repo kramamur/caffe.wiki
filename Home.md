@@ -17,3 +17,5 @@ BVLC also provides an unofficial wiki at https://github.com/BVLC/caffe/wiki.
 
 This wiki (https://github.com/NVIDIA/caffe/wiki) is specific to NVIDIA's fork of Caffe.
 
+## kramamur/caffe
+This wiki (https://github.com/kramamur/caffe/wiki/How-to-Build-on-Mac) talks about how to build NVIDIA/caffe on the Mac.
