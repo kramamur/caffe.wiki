@@ -12,9 +12,9 @@ My system specifications as follows:
   
 * Clone from this repo from branch caffe-0.14 - `git clone https://github.com/kramamur/caffe/tree/caffe-0.14 /usr/local/caffe`
 
-* Make sure you have the latest NVIDIA graphics driver and toolkit from [CUDA Downloads](https://developer.nvidia.com/cuda-downloads)  
+* Make sure you have NVIDIA graphics driver and toolkit version 7.5 from [CUDA Downloads](https://developer.nvidia.com/cuda-downloads)  
 
-* Alternatively you can install the driver and toolkit separately. For drivers go [here](http://www.nvidia.com/download/driverResults.aspx/78853/en-us) or [here](http://www.nvidia.com/object/mac-driver-archive.html). If you choose this separate path, make sure the Driver is newer than Toolkit (and uncheck the CUDA Driver option during toolkit install)  
+* Alternatively you can install the toolkit separately (if you already have the driver installed). If you choose this separate path, make sure the Driver is newer than Toolkit (and uncheck the CUDA Driver option during toolkit install). We are going to use cuDNN 4.0 so you will need CUDA Toolkit version 7.0 or 7.5.  
   
 * After CUDA Toolkit install, build the samples and run deviceQuery. You could also simply build the deviceQuery sample.  
   
