@@ -10,7 +10,7 @@ My system specifications as follows:
   
 ## Steps
   
-* Clone from this repo from branch caffe-0.14 - `git clone https://github.com/kramamur/caffe/tree/caffe-0.14 /usr/local/caffe`
+* Clone from this repo from branch caffe-0.14 - `git clone https://github.com/kramamur/caffe/tree/caffe-0.14 ~/caffe`
 
 * Make sure you have NVIDIA graphics driver and toolkit version 7.5 from [CUDA Downloads](https://developer.nvidia.com/cuda-downloads)  
 
@@ -97,7 +97,7 @@ endif
 * Set some environment variables. You can add this to your `~/.profile` or `~/.bashrc` files and source them. My caffe was cloned into `/usr/local/caffe`. If you cloned into a different directory use appropriate `DYLD_FALLBACK_LIBRARY_PATH`.
   
 ``` shell
-export DYLD_FALLBACK_LIBRARY_PATH=/usr/local/cuda/lib:/usr/local/opt/openblas/lib:/usr/local/opt/opencv/lib:/usr/local/lib:/usr/lib:/usr/local/caffe/build/lib
+export DYLD_FALLBACK_LIBRARY_PATH=/usr/local/cuda/lib:/usr/local/opt/openblas/lib:/usr/local/opt/opencv/lib:/usr/local/lib:/usr/lib:~/caffe/build/lib
 export CUDA_HOME=/usr/local/cuda
 export CUDA_TOOLKIT_INCLUDE=/usr/local/cuda/include
 ```
